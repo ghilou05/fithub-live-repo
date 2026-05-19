@@ -1,0 +1,47 @@
+.stats-box {
+    background-color: #080808;
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    border-radius: 15px;
+    border: solid #1a1a1a 1px;
+    margin: 125px 20px;
+    flex-wrap: wrap;
+    width: calc(100% - 40px);
+
+    &__stat {
+        text-align: center;
+        padding: 25px 60px;
+
+        &__main {
+            font-size: 36px;
+            font-weight: 700;
+        }
+
+        &__subtext {
+            color: #6b7280;
+        }
+    }
+}
+
+@media (max-width: 851px) {
+    .stats-box {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .stats-box {
+        flex-direction: column;
+        margin: 60px 20px;
+
+        &__stat {
+            padding: 20px 40px;
+            border-bottom: solid #1a1a1a 1px;
+
+            &:last-child {
+                border-bottom: none;
+            }
+        }
+    }
+}

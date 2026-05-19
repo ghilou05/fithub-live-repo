@@ -1,0 +1,61 @@
+.hero-banner {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 50px;
+    margin-top: 50px;
+
+    &__text-wrap {
+        display: flex;
+        flex-direction: column;
+
+        &__title {
+            font-size: 50px;
+            font-weight: 900;
+            font-style: italic;
+        }
+
+        &__subtext {
+            color: #adaaaa;
+        }
+    }
+
+    &__add-button {
+        background-color: #ccff00;
+        color: #000;
+        padding: 10px 20px;
+        border-radius: 8px;
+        font-weight: 600;
+    }
+}
+
+.add-exercise-modal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #080808;
+    padding: 200px;
+    display: flex;
+    border-radius: 25px;
+    border: solid #1a1a1a 1px;
+
+
+    &__form-wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+
+        &__submit-button {
+            background-color: #ccff00;
+            max-width: fit-content;
+            align-self: center;
+            color: #000;
+            padding: 10px 50px;
+            border-radius: 10px;
+        }
+
+        &__submit-button:hover {
+        }
+    }
+}

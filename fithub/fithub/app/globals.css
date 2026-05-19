@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 3.9%;
+    /* ... rest of your CSS variables ... */
+  }
+  .dark {
+    /* ... */
+  }
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+      background-color: #050505;
+      color: #FFFFFF;
+      /* Grid background effect matching IMAGE_10 */
+      background-image: 
+        linear-gradient(to right, #111 1px, transparent 1px),
+        linear-gradient(to bottom, #111 1px, transparent 1px);
+      background-size: 40px 40px;
+}

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Recurse -Filter \"page.tsx\" \"C:\\\\Users\\\\ghile\\\\fithub-org\\\\fitness-app-web-V2\\\\fithub\\\\fithub\")",
+      "Bash(Select-Object FullName)"
+    ]
+  }
+}

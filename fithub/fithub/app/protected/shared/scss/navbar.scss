@@ -1,0 +1,29 @@
+.navbar {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #181818;
+    padding: 20px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100vw;
+
+    &__wrap {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+
+        &__icon {
+            width: 25px;
+            height: 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        &__text {
+            color: #71717a;
+        }
+    }
+}

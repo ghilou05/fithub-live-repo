@@ -1,0 +1,48 @@
+.workouts-cards {
+    display: flex;
+    gap: 25px;
+    flex-direction: row;
+}
+
+.workout-card {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    background-color: #1a1a1a;
+    max-width: 300px;
+    gap: 10px;
+    padding: 30px 40px 40px 30px;
+    border: 1px solid #484848;
+    border-radius: 7px;
+
+    &__header {
+        display: flex;
+        align-items: center;
+        gap: 25px;
+
+        &__icon {
+            background-color: #262626;
+            padding: 15px;
+            border-radius: 8px;
+        }
+    }
+
+    &__name {
+        font-size: 25px;
+        font-weight: 900;
+        font-style: italic;
+        margin-bottom: 10px;
+    }
+
+    &__no-of-exercises {
+        display: flex;
+        align-items: center; 
+        gap: 10px;  
+    }
+
+    &__duration {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+}

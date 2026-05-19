@@ -1,0 +1,38 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    margin-top: 25px;
+
+    &__logo {
+        display: flex;
+        align-items: center;
+
+        &__name {
+            font-weight: 800;
+        }
+    }
+
+    &__badge {
+        color: #ccff00;
+        background-color: #0e1104;
+        border: solid #415203 1px;
+        padding: 8px 18px;
+        border-radius: 50px;
+        font-weight: 700;
+        font-size: 12px;
+        letter-spacing: 0.05em;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 0 16px;
+
+        &__badge {
+            font-size: 10px;
+            padding: 6px 12px;
+        }
+    }
+}

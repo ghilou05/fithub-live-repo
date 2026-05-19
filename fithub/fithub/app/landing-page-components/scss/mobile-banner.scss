@@ -1,0 +1,58 @@
+.mobile-banner {
+    display: flex;
+    gap: 35%;
+    align-items: center;
+    margin-top: 200px;
+    padding: 0 20px;
+
+    &__text {
+        max-width: 35%;
+        padding-left: 25px;
+
+        &__title {
+            font-size: 45px;
+            font-weight: 800;
+        }
+
+        &__desc {
+            color: #9ca3af;
+            margin-top: 16px;
+        }
+    }
+}
+
+@media (max-width: 900px) {
+    .mobile-banner {
+        flex-direction: column;
+        gap: 40px;
+        margin-top: 80px;
+        text-align: center;
+
+        &__text {
+            max-width: 100%;
+            padding-left: 0;
+
+            &__title {
+                font-size: 36px;
+            }
+        }
+
+        &__image {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+    }
+}
+
+@media (max-width: 600px) {
+    .mobile-banner {
+        margin-top: 60px;
+
+        &__text {
+            &__title {
+                font-size: 28px;
+            }
+        }
+    }
+}

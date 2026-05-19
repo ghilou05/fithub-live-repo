@@ -1,0 +1,40 @@
+.workouts-side-nav {
+  background: #131313;
+  display: flex;
+  flex-direction: column;
+  padding-top: 35px;
+  border: 2px solid #1f1f1f;
+  height: 100vh;
+
+  &__link {
+    padding: 10px 20px;
+    margin: 10px 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #717171;
+
+    a {
+        font-weight: 700;
+    }
+
+    &--active {
+      background: linear-gradient(
+        to right,
+        rgba(243, 255, 202, 0.1),
+        transparent
+      );
+      color: #f3ffca;
+      border-right: 4px solid #f3ffca;
+      border-radius: 5px;
+    }
+  }
+
+  &__icon {
+    color: "rgb(113, 113, 113)";
+
+    &--active {
+        color: #f3ffca;
+    }
+  }
+}

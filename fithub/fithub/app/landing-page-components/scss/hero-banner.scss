@@ -1,0 +1,149 @@
+.hero-banner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 550px;
+    align-self: center;
+    gap: 35px;
+    margin-top: 50px;
+    padding: 0 20px;
+
+    &__pin {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        color: #ccff00;
+        background-color: #0e1104;
+        padding: 10px 30px;
+        border: solid #415203 1px;
+        border-radius: 50px;
+
+        &__bolt {
+            width: 10px;
+            height:10px;
+        }
+
+        p {
+            margin: 0;
+        }
+    }
+
+    &__heading {
+        text-align: center;
+        font-size: 60px;
+        font-weight: 1000;
+
+        &__glow-progress {
+            background: linear-gradient(to bottom, #CCFF00, #00FFCC);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        &__glow-faster {
+            background: linear-gradient(to bottom, #00CCFF, #00FFAA);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    }
+
+    &__sub {
+        color: #9ca3af;
+        text-align: center;
+    }
+
+    &__notify {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        &__input {
+            background-color: #0e1104;
+            border: solid #415203 1px;
+            border-radius: 10px;
+            color: #fff;
+            padding: 15px 20px;
+            outline: none;
+            font-size: 14px;
+            width: 220px;
+
+            &::placeholder {
+                color: #6b7280;
+            }
+
+            &:focus {
+                border-color: #ccff00;
+            }
+        }
+
+        &__button {
+            background-color: #ccff00;
+            color: black;
+            padding: 15px 25px;
+            border-radius: 10px;
+            transition: background-color ease 0.5s;
+            font-weight: 700;
+            white-space: nowrap;
+            cursor: pointer;
+        }
+
+        &__button:hover:not(&__button--loading) {
+            background-color: #D8FF94;
+        }
+
+        &__button--loading {
+            opacity: 0.6;
+            cursor: default;
+        }
+    }
+
+    &__hint {
+        color: #6b7280;
+        font-size: 13px;
+        margin-top: -15px;
+    }
+
+    &__success {
+        color: #ccff00;
+        background-color: #0e1104;
+        border: solid #415203 1px;
+        border-radius: 10px;
+        padding: 14px 24px;
+        font-weight: 600;
+        text-align: center;
+    }
+
+    &__feedback {
+        font-size: 13px;
+        margin-top: -15px;
+
+        &--error {
+            color: #f87171;
+        }
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-banner {
+        margin-top: 30px;
+        gap: 24px;
+
+        &__heading {
+            font-size: 38px;
+        }
+
+        &__notify {
+            flex-direction: column;
+            width: 100%;
+
+            &__input {
+                width: 100%;
+            }
+
+            &__button {
+                width: 100%;
+                text-align: center;
+            }
+        }
+    }
+}
